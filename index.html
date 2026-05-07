@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My-Bussieness Website</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- LINKINIG FONT AWESOME ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -  NAVIGATION BAR SECTION -->
+    <header>
+      <nav class="nav-bar section-content">
+        <a href="#" class="logo">
+          <h2 class="logo-text">
+            <img src="./images/logoOfCF.png " alt="logoOfCF" /> Cafe Adda
+          </h2>
+        </a>
+        <ul class="nav-menu">
+          <button id="menu-close-button" class="fas fa-times"></button>
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu" class="nav-link">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a href="#gallery" class="nav-link">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <button id="menu-open-button" class="fas fa-bars"></button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO SECTION - HOME PAGE OF WEBSITE -->
+
+      <section class="hero-section" id="home">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Coffee . Conversations . Comfort.</h2>
+            <h3 class="subtitle">Your everyday Cafe spot in the city.</h3>
+            <p class="description">
+              Fresh brews, good food, and late-night vibes made for friends,
+              work, and chill evenings.
+            </p>
+            <div class="buttons">
+              <a href="#menu" class="button order-now">Explore Menu</a>
+              <a href="#contact" class="button contact-us">Book Table</a>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <img alt="Hero" src="./images-new/hero.png" class="hero-image" />
+          </div>
+        </div>
+      </section>
+      <section class="about-section" id="about">
+        <div class="section-content section-common">
+          <div class="about-image-wrapper">
+            <img
+              class="about-image"
+              alt="aboutImage"
+              src="./images-new/about-cafe.png"
+            />
+          </div>
+          <div class="about-details section-common">
+            <p class="about-title title">About Us</p>
+            <p class="about-para section-content">
+              A modern urban Cafe serving handcrafted coffee, quick bites, and
+              relaxing vibes for the new generation.
+            </p>
+            <div class="social-icons">
+              <!-- <i class="fa-brands fa-instagram"></i> -->
+              <h3 class="fa-brands fa-facebook"></h3>
+              <h3 class="fa-brands fa-instagram"></h3>
+              <h3 class="fa-brands fa-x-twitter"></h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="menu-section" id="menu">
+        <h2 class="about-title menu-title-head section-common">
+          Crowd Favorites
+        </h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-image-wrapper">
+                <img src="./images/hot-beverages.png" alt="menu-item-image" />
+              </div>
+              <div class="menu-title-wrapper">
+                <h3 class="menu-title">hot-beverages</h3>
+              </div>
+              <div class="menu-item-description-wrapper">
+                <div class="menu-item-description-wrapper">
+                  <p class="menu-item-description section-content">
+                    At Brew Haven, we believe every cup of coffee should be an
+                    experience. We source quality beans, roast with precision,
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="testimonials-section" id="testimonials">
+        <h2 class="testimonials-title menu-title-head section-common">
+          Testimonials
+        </h2>
+        <div class="section-content">
+          <div class="slider-container section-common">
+            <div class="slides">
+              <div class="slide">
+                <img src="./testo-images/user1.jpg" class="user-image" />
+                <h3 class="name">Saurabh More</h3>
+                <i class="feedback"
+                  >“Food, music, ambience — everything was amazing.”</i
+                >
+              </div>
+            </div>
+            <div class="slides">
+              <div class="slide">
+                <img src="./testo-images/user2.png" class="user-image" />
+                <h3 class="name">Sneha Gawande</h3>
+                <i class="feedback">“Loved the aesthetic and coffee vibe.”</i>
+              </div>
+            </div>
+            <div class="slides">
+              <div class="slide">
+                <img src="./testo-images/user3.jpg" class="user-image" />
+                <h3 class="name">Aryan Chavan</h3>
+                <i class="feedback">“Perfect Cafe for work and hangouts.”</i>
+              </div>
+            </div>
+
+            <div class="slider-buttons">
+              <div class="slider__btn--left">&lt</div>
+              <div class="slider__btn--right">&gt</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="gallary-section" id="gallery">
+        <h2 class="gallary-section-title menu-title-head section-common">
+          Cafe Moments
+        </h2>
+        <div class="gallary-container section-content">
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-1.jpg"
+              alt="gallary-1"
+              class="gallary-image"
+            />
+          </div>
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-2.jpg"
+              alt="gallary-2"
+              class="gallary-image"
+            />
+          </div>
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-3.jpg"
+              alt="gallary-3"
+              class="gallary-image"
+            />
+          </div>
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-4.jpg"
+              alt="gallary-4"
+              class="gallary-image"
+            />
+          </div>
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-5.jpg"
+              alt="gallary-5"
+              class="gallary-image"
+            />
+          </div>
+          <div class="gallary-item section-common">
+            <img
+              src="./images/gallery-6.jpg"
+              alt="gallary-6"
+              class="gallary-image"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <h2 class="gallary-section-title menu-title-head section-common">
+          Visit Cafe Adda
+        </h2>
+        <div class="contact-container">
+          <!-- Contact Info DIV -->
+          <div class="contact-info">
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-location-crosshairs"></div>
+              <div class="contact-description">College Road, Nashik</div>
+            </div>
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-envelope"></div>
+              <div class="contact-description">cafeadda@gmail.com</div>
+            </div>
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-phone"></div>
+              <div class="contact-description">+91 98765 43210</div>
+            </div>
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-clock"></div>
+              <div class="contact-description">Mon – Fri : 9 AM – 11 PM</div>
+            </div>
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-clock"></div>
+              <div class="contact-description">Sat – Sun : 9 AM – 11:30 PM</div>
+            </div>
+            <div class="contact-us">
+              <div class="contact symbol fa-solid fa-globe"></div>
+              <div class="contact-description">cafeadda.in</div>
+            </div>
+          </div>
+          <!-- Contact Input Div -->
+          <div class="contact-input-container">
+            <input
+              type="text"
+              placeholder="Your name"
+              class="contact-input"
+              required
+            />
+            <input
+              type="email"
+              placeholder="Your email"
+              class="contact-input"
+              required
+            />
+            <textarea
+              placeholder="Your message"
+              class="contact-input"
+              required
+            ></textarea>
+            <button class="submit-button">Submit</button>
+          </div>
+        </div>
+      </section>
+      <footer class="footer-section">
+        <p class="copyright-text">© Designed & Developed by yuznap_dev</p>
+        <div class="social-icons">
+          <!-- <i class="fa-brands fa-instagram"></i> -->
+          <h3 class="fa-brands fa-facebook"></h3>
+          <h3 class="fa-brands fa-instagram"></h3>
+          <h3 class="fa-brands fa-x-twitter"></h3>
+        </div>
+        <p class="policy-text">
+          <a href="#" class="policy-link">Privacy Policy</a>
+          <span class="seperator">•</span>
+          <a href="#" class="policy-link">Refund Policy</a>
+        </p>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
